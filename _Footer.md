@@ -1,5 +1,5 @@
 ## Tools
-## Backend Language
+## Backend
 GoLang is the programming language that will be used to build our backend.
 
 GoLang tour: https://tour.golang.org/welcome/1
