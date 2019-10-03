@@ -68,7 +68,7 @@ const Pi = 3.14
 const World = "世界"
 ```
 
-### Loops and If\Else Statements
+### Basic Statements
 #### Loops
 * Go has only one looping construct, the `for` loop. 
 ```
