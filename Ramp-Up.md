@@ -10,8 +10,8 @@ The tips written here are taken from the official documentation of GoLang. Click
 package main
 
 import (
-	"fmt"
-	"math/rand"
+    "fmt"
+    "math/rand"
 )
 ```
 * Write multiple import statements _is not a good style._
@@ -27,9 +27,9 @@ import "math"
 
 ```
 func sumAndDiff(x, y int) (sum, diff int) {
-        sum = x + y
-        diff = x - y
-	return sum, diff
+    sum = x + y
+    diff = x - y
+    return sum, diff
 }
 ```
 * _Naked_ return is not recomendable. They can harm readability in longer functions.
@@ -66,4 +66,36 @@ g := 0.867 + 0.5i // complex128
 ```
 const Pi = 3.14
 const World = "世界"
+```
+
+### Loops and If\Else Statements
+#### Loops
+* Go has only one looping construct, the `for` loop. 
+```
+sum := 0
+for i := 0; i < 10; i++ {
+    sum += i
+}
+```
+* `for` is Go's `while`
+```
+for sum > 0 {
+    sum -= 1
+}
+```
+#### If\Else Statements
+* The expression need not be surrounded by parentheses `( )` but the braces `{ }` are required.
+* Like `for`, the `if` statement can start with a short statement to execute before the condition.
+* Variables declared inside an `if` short statement are also available inside any of the `else` blocks.
+```
+func pow(x, n, lim float64) float64 {
+    if v := math.Pow(x, n); v < lim {
+        return v
+    } else {
+        fmt.Printf("%g >= %g\n", v, lim)
+    }
+    // can't use v here, though
+
+    return lim
+}
 ```
