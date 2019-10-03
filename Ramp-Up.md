@@ -35,6 +35,7 @@ func sumAndDiff(x, y int) (sum, diff int) {
 * _Naked_ return is not recomendable. They can harm readability in longer functions.
 
 ### Variables and Types
+#### Variable Declaration
 * The `var` statement declares a list of variables.
 * If the type is omitted, the variable will take the type of the initializer.
 * Inside a function, the `:=` short assignment statement can be used in place of a `var` declaration with implicit type.
@@ -42,13 +43,27 @@ func sumAndDiff(x, y int) (sum, diff int) {
 * Variables declared without an explicit initial value are given their _zero_ value.
 
 ```
-var c, python, java bool
-var i, j int = 1, 2
-var c, python, java = true, false, "no!"
+var c, python, java bool                   // vars of type bool
+var i, j int = 1, 2                        // vars of type int initialized 
+var c, python, java = true, false, "no!"   // vars without a defined type initialized
 var (
 	ToBe   bool       = false
 	MaxInt uint64     = 1<<64 - 1
 	z      complex128 = cmplx.Sqrt(-5 + 12i)
-)
-
+)                                          // vars declaration like import statements
+```
+#### Type Conversion
+* The expression `T(v)` converts the value `v` to the type `T`.
+* Unlike in C, in Go assignment between items of different type requires an explicit conversion.
+```
+i := 42           // int
+f := 3.142        // float64
+g := 0.867 + 0.5i // complex128
+```
+#### Constants
+* Constants are declared like variables, but with the `const` keyword.
+* Constants cannot be declared using the `:=` syntax.
+```
+const Pi = 3.14
+const World = "世界"
 ```
