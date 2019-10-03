@@ -1,5 +1,5 @@
 ## Tools
-## Backend
+## Backend and Schema
 GoLang is the programming language that will be used to build our backend. The scheme of the backend will be the following:
 1. Route.- The router takes the request and decides which methods will handle the request.
 2. Service.- In charge of including the logic for specific methods.
