@@ -8,6 +8,7 @@ GoLang tour: https://tour.golang.org/welcome/1
 According to my current research, there are many tools that can be used to implement the visualization part. Many of them are incredible, however, they are paid (so expensive).  
 
 
-Cytoscape.js is an open-source library, it is a basic library but can fit our requirements, besides that we can modify the source-code as we like.
+Cytoscape.js and D3.js are open-source libraries, they are basic libraries but can fit our requirements, besides that we can modify the source-code as we like.
 
-Source: https://github.com/cytoscape/cytoscape.js/tree/master
+Source1: https://github.com/cytoscape/cytoscape.js/tree/master
+Source2: https://github.com/d3/d3
