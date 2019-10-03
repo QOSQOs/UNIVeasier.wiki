@@ -1,6 +1,10 @@
 ## Tools
 ## Backend
-GoLang is the programming language that will be used to build our backend.
+GoLang is the programming language that will be used to build our backend. The scheme of the backend will be the following:
+1. Route.- The router takes the request and decides which methods will handle the request.
+2. Service.- In charge of including the logic for specific methods.
+3. Dao.- Manage the object's persistence layer.
+4. Model.- Manage the object or class created based on the database.
 
 GoLang tour: https://tour.golang.org/welcome/1
 
